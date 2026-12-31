@@ -27,7 +27,7 @@ const int MOD = 1e9 + 7;
 
 const int N = 111;
 int a[N];
-int visit[N];
+int vis[N];
 
 void pappu() {
     int n;
@@ -38,12 +38,12 @@ void pappu() {
     }
     int ans = 1;
     for (int i = 0; i < n; i++) {
-        fill(visit, visit + n, 0);
+        fill(vis, vis + n, 0);
         int x = i;
         int cnt = 0;
-        while (visit[x] == 0) {
+        while (vis[x] == 0) {
             cnt++;
-            visit[x] = 1;
+            vis[x] = 1;
             x = a[x];
         }
         if (cnt % 2 == 0) {
